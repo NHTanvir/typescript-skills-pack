@@ -1,0 +1,1 @@
+{ "compilerOptions": { "module": "preserve", "strict": true, "verbatimModuleSyntax": true } }

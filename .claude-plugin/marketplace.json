@@ -1,0 +1,14 @@
+{
+  "name": "typescript-skills-pack",
+  "owner": {
+    "name": "NHTanvir"
+  },
+  "plugins": [
+    {
+      "name": "typescript-skills-pack",
+      "source": "./",
+      "description": "Ten TypeScript skills that make coding agents pass tsc, tests and lint before they say done.",
+      "version": "0.1.0"
+    }
+  ]
+}

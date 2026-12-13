@@ -1,0 +1,25 @@
+{
+  "name": "typescript-skills-pack",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Markdown skill pack that teaches AI coding agents strict, test-first TypeScript workflows.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "lint": "markdownlint-cli2",
+    "validate": "node scripts/validate.mjs",
+    "check:version": "node scripts/check-version.mjs",
+    "bundle": "node scripts/bundle.mjs",
+    "test": "node --test \"test/*.test.mjs\"",
+    "typecheck:fixture": "tsc -p test/fixture-ts/good --noEmit",
+    "test:fixture": "vitest run --root test/fixture-ts/good"
+  },
+  "devDependencies": {
+    "markdownlint-cli2": "0.24.2",
+    "typescript": "7.0.2",
+    "vitest": "5.1.2"
+  }
+}

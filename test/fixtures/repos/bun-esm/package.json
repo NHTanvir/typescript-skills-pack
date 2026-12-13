@@ -1,0 +1,5 @@
+{
+  "name": "bun-esm",
+  "type": "module",
+  "devDependencies": { "typescript": "^5.9.0", "@types/bun": "latest" }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "typescript-skills-pack",
+  "version": "0.1.0",
+  "description": "Ten TypeScript skills that make coding agents pass tsc, tests and lint before they say done. No setup step.",
+  "author": {
+    "name": "NHTanvir",
+    "url": "https://github.com/NHTanvir"
+  },
+  "homepage": "https://github.com/NHTanvir/typescript-skills-pack",
+  "repository": "https://github.com/NHTanvir/typescript-skills-pack",
+  "license": "MIT",
+  "keywords": ["typescript", "skills", "tsc", "vitest", "tdd"]
+}
